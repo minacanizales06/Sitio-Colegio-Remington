@@ -1,0 +1,150 @@
+
+html { scroll-behavior: smooth; }
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Roboto, sans-serif; }
+
+:root {
+    --azul-remington: #002e5b;
+    --dorado-remington: #e67e22;
+    --gris-fondo: #f4f7f6;
+}
+
+body { background: white; color: #333; line-height: 1.6; min-height: 100vh; }
+
+
+.top-bar {
+    background: var(--dorado-remington);
+    color: white;
+    font-size: 0.75rem;
+    text-align: center;
+    padding: 5px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.main-header {
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+}
+
+
+.logo-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    gap: 20px;
+}
+
+.logo-img { width: 65px; }
+.header-text h1 { color: var(--azul-remington); font-size: 1.6rem; letter-spacing: 1px; }
+.slogan { font-style: italic; color: #777; font-size: 0.85rem; }
+
+
+.nav-bar { 
+    background: var(--azul-remington); 
+    display: flex; 
+    justify-content: center; 
+    flex-wrap: wrap;
+}
+
+.nav-bar a {
+    color: white;
+    text-decoration: none;
+    padding: 15px 25px;
+    display: inline-block;
+    font-size: 0.85rem;
+    font-weight: bold;
+    transition: 0.3s;
+    text-transform: uppercase;
+}
+
+.nav-bar a:hover { 
+    background: var(--dorado-remington); 
+}
+
+
+.hero-section {
+    height: 70vh;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}
+
+.badge { background: var(--dorado-remington); padding: 5px 15px; border-radius: 20px; font-size: 0.8rem; margin-bottom: 15px; display: inline-block; }
+.hero-content h2 { font-size: 3rem; font-weight: 800; margin-bottom: 10px; }
+
+/* Secciones Generales */
+.container { max-width: 1200px; margin: auto; padding: 40px 20px; }
+.info-section { padding: 60px 0; }
+
+.title-wrap { text-align: center; margin-bottom: 40px; }
+.title-wrap h2 { font-size: 2.2rem; color: var(--azul-remington); }
+.line { width: 50px; height: 4px; background: var(--dorado-remington); margin: 15px auto; }
+
+
+.levels-grid, .philosophy-grid { 
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+    gap: 30px; 
+    margin-top: 40px; 
+}
+
+.level-box, .philo-card { 
+    background: white; 
+    padding: 40px 25px; 
+    border-bottom: 5px solid var(--azul-remington); 
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.level-box:hover, .philo-card:hover { transform: translateY(-10px); border-color: var(--dorado-remington); }
+
+
+.inter-grid, .campus-grid { 
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+    gap: 20px; 
+}
+
+.inter-card, .campus-card { 
+    background: var(--azul-remington); 
+    color: white; 
+    padding: 40px; 
+    text-align: center; 
+    border-radius: 8px; 
+}
+
+.campus-card {
+    background: var(--gris-fondo);
+    color: var(--azul-remington);
+    border: 1px dashed #ccc;
+}
+
+
+.scholarship-section { 
+    background: var(--azul-remington); 
+    color: white; 
+    padding: 40px; 
+    border-radius: 15px;
+    text-align: center;
+}
+
+.beca-item { 
+    background: rgba(255,255,255,0.1); 
+    padding: 20px; 
+    margin: 15px 0; 
+    border-radius: 10px; 
+}
+
+
+.main-footer { background: #1a1a1a; color: #aaa; padding-top: 40px; margin-top: 50px; }
+.footer-grid { display: flex; justify-content: space-around; flex-wrap: wrap; max-width: 1200px; margin: auto; padding-bottom: 30px; }
+.bottom-footer { background: #111; padding: 20px; text-align: center; font-size: 0.8rem; border-top: 1px solid #222; }
